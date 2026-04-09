@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #111111, #0a0a0a);
+  color: #e5e5e5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.navbar h2 {
+  font-weight: 600;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  color: #9ca3af;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #a78bfa;
+}
+
+.container {
+  text-align: center;
+  margin-top: 120px;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.container p {
+  font-size: 17px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  color: #9ca3af;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  position: relative;
+  background: #111111;
+  border: 1px solid #1f1f1f;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 14px;
+  width: 300px;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 0 transparent;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #a78bfa, transparent);
+  top: 0;
+  left: 20%;
+  opacity: 0.4;
+}
+
+.card:hover {
+  border-color: #a78bfa;
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(167, 139, 250, 0.15);
+}
+
+.card p {
+  margin: 8px 0;
+}
+
+.card b {
+  color: #e5e5e5;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(167, 139, 250, 0.3);
+}
+
+input, select {
+  margin: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #1f1f1f;
+  background: #0f0f0f;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+input:hover, select:hover {
+  border-color: #444;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #a78bfa;
+  box-shadow: 0 0 10px rgba(167, 139, 250, 0.2);
+}
+
+/* RADIO */
+input[type="radio"] {
+  accent-color: #a78bfa;
+  cursor: pointer;
+}
